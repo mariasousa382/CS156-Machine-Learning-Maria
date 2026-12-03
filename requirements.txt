@@ -7,3 +7,8 @@ jupyter
 notebook
 jupyterlab
 ipykernel
+torch
+sentence-transformers
+certifi
+pymupdf
+nltk
